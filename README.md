@@ -1,4 +1,3 @@
-# moneytrack
 # MoneyTrack 💰
 
 Sistema de controle financeiro desenvolvido com JavaScript puro, que permite cadastrar receitas e despesas, calcular saldo automaticamente e armazenar os dados localmente no navegador.
