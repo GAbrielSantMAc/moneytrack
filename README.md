@@ -1,6 +1,6 @@
 # MoneyTrack 💰
 
-Sistema de controle financeiro desenvolvido com JavaScript puro, que permite cadastrar receitas e despesas, calcular saldo automaticamente e armazenar os dados localmente no navegador.
+Este é meu mais novo sistema de controle financeiro desenvolvido com JavaScript puro, que permite cadastrar receitas e despesas, calcular saldo automaticamente e armazenar os dados localmente no navegador.
 
 ## 🚀 Funcionalidades
 - Cadastro de receitas e despesas com descrição, valor e tipo
@@ -18,7 +18,6 @@ Sistema de controle financeiro desenvolvido com JavaScript puro, que permite cad
 ## 🌍 Deploy
 Você pode acessar o sistema online pelo GitHub Pages:  
 https://seuusuario.github.io/moneytrack/  
-*(Substitua `seuusuario` pelo seu nome de usuário no GitHub)*
 
 ## 📌 Objetivo do Projeto
 Este projeto foi desenvolvido com o objetivo de praticar manipulação dinâmica do DOM, lógica de programação, uso de armazenamento local no navegador e criação de interfaces simples e funcionais.
